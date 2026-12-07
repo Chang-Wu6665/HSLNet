@@ -1,8 +1,6 @@
 # HSLNet
 Cross-modal Hierarchical and Symmetric Lightweight Network for RGB-D Salient Object Detection
 
-# Authorship
-Chang Wu、Haoran Gao、Lupiao Hu、Fasheng Wang
 
 # Architecture
 ![image](https://github.com/Chang-Wu6665/HSLNet/blob/main/17e3c57dbfd3d303342ddc75790f3e3.png)
